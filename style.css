@@ -1,0 +1,191 @@
+/*
+  1. General Body Styling
+  - font-family: Cairo (loads from Google Fonts for beautiful Arabic text).
+  - background-color: light gray (#f8f9fa) for a clean look.
+  - line-height: 1.9 for comfortable reading spacing.
+*/
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f8f9fa;
+    line-height: 1.9;
+}
+
+/*
+  2. Smooth Scroll for HTML
+  Makes page scrolling smooth when navigating between sections.
+  e.g., clicking a navbar link will scroll smoothly instead of jumping.
+*/
+html {
+    scroll-behavior: smooth;
+}
+
+/*
+  3. Section Offset for Sticky Navbar
+  scroll-margin-top: 90px ensures that when you click a nav link,
+  the section is not hidden behind the sticky navbar.
+  The navbar is about 90px tall, so sections start just below it.
+*/
+section {
+    scroll-margin-top: 90px;
+}
+
+/*
+  4. Hero Header Container
+  - position: relative to allow absolute positioning of children.
+  - width: 100% to span full page width.
+  - overflow: hidden to crop any part of the image that goes outside.
+  - display: flex, justify-content: center, align-items: center to center content.
+  - padding: 0 and box-sizing: border-box to control layout accurately.
+*/
+.hero-header {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+  5. Hero Image Styling (Cover Image)
+  - width: 100% and max-width: 100% to make it responsive.
+  - height: auto to keep original aspect ratio.
+  - object-fit: cover to fill the container while keeping aspect ratio.
+  - object-position: center to center the image in the container.
+  This combination ensures the image looks good on all screen sizes.
+*/
+.hero-header img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/*
+  6. Overlay Darkening Layer
+  - position: absolute to place it on top of the image.
+  - inset: 0 means top, right, bottom, left = 0 (covers entire parent).
+  - background: semi-transparent black (rgba(0,0,0,0.45)) to darken image slightly.
+  This makes white text on top more readable.
+*/
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/*
+  7. Hero Content (Title + Subtitle)
+  - position: absolute to place it over the image and overlay.
+  - inset: 0 to cover full parent area.
+  - flex, flex-direction: column, justify-content: center, align-items: center
+    to center text vertically and horizontally.
+  - color: white for text on dark overlay.
+  - text-align: center for centered alignment.
+  - padding: 10px for small spacing from edges.
+  - z-index: 2 to sit above overlay and image.
+*/
+.hero-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    z-index: 2;
+}
+
+/*
+  8. Hero Title (h1) Boldness
+  font-weight: 800 makes the main title very bold and prominent.
+*/
+.hero-content h1 {
+    font-weight: 800;
+}
+
+/*
+  9. Navbar Link Styling
+  - font-weight: 600 for semi-bold readable text.
+  - padding: 12px 16px for comfortable spacing around each link.
+*/
+.navbar-nav .nav-link {
+    font-weight: 600;
+    padding: 12px 16px;
+}
+
+/*
+  10. Card Styling
+  - border: none to remove default border.
+  - border-radius: 15px for rounded corners.
+  - transition: all 0.3s ease for smooth hover effect.
+*/
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+/*
+  11. Card Hover Effect
+  - transform: translateY(-3px) lifts the card slightly on hover.
+  This creates an interactive, modern feel.
+*/
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/*
+  12. Card Title Styling
+  - color: #0d6efd (Bootstrap primary blue) for attractive headings.
+  - font-weight: 700 for bold text.
+  - margin-bottom: 15px for spacing below the title.
+*/
+.card-title {
+    color: #0d6efd;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/*
+  13. Footer Styling
+  - background: dark gray (#212529) for contrast.
+  - color: white for readable text on dark background.
+*/
+.footer {
+    background: #212529;
+    color: white;
+}
+
+/*
+  14. Mobile Responsive Adjustments
+  Only applies when screen width is 768px or less (phones and small tablets).
+
+  - hero-header img:
+    * object-fit: contain ensures no part of the image is cropped.
+    * object-position: center top keeps the top part of the image visible.
+  - hero-content h1: smaller font size (1.7rem) for mobile.
+  - hero-content p: smaller font size (0.95rem) for mobile.
+*/
+@media (max-width: 768px) {
+    .hero-header img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        object-position: center top;
+    }
+
+    .hero-content h1 {
+        font-size: 1.7rem;
+    }
+
+    .hero-content p {
+        font-size: 0.95rem;
+    }
+}

@@ -1,0 +1,225 @@
+<!--
+  1. HTML5 Document Type Declaration
+  Indicates this is an HTML5 document.
+-->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+
+    <!--
+      2. charset="UTF-8"
+      Ensures all characters (Arabic, Bengali, English) display correctly.
+    -->
+    <meta charset="UTF-8">
+
+    <!--
+      3. viewport meta tag
+      Makes the page responsive on mobile and tablets.
+      width=device-width: matches screen width.
+      initial-scale=1: no zoom on load.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--
+      4. page title
+      Text shown in the browser tab.
+    -->
+    <title>السيرة الذاتية - أ.د. مشعل اللهيبي</title>
+
+    <!--
+      5. Bootstrap CSS CDN
+      Loads Bootstrap's pre-built styles (layout, buttons, navbar, cards, spacing).
+      Speeds up development with ready-to-use components.
+    -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!--
+      6. Google Fonts — Cairo
+      Loads the Cairo font for beautiful Arabic typography.
+      Includes weights from 300 (light) to 800 (extra bold).
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!--
+      7. Custom CSS
+      Loads your own style.css file for custom styling.
+      Custom styles override or extend Bootstrap's default styles.
+    -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!--
+  8. Hero Header (Cover Banner)
+  This is the top large cover image of the website.
+
+  - hero-header: wrapper class with position, overflow, and display set in CSS.
+  - <img>: the cover image.
+  - hero-overlay: a semi-transparent dark overlay over the image.
+  - hero-content: title "أ.د. مشعل اللهيبي" and subtitle "أستاذ بجامعة أم القرى" centered on top.
+
+  position: absolute is used in CSS to place overlay and content on top of the image.
+-->
+<header class="hero-header">
+    <img src="images/cover-page-for-website.jpg" alt="cover">
+    <div class="hero-overlay"></div>
+  </header>
+
+<!--
+  9. Navbar (Navigation Menu)
+  - sticky-top: navbar stays fixed at the top when scrolling.
+  - bg-white: white background.
+  - shadow-sm: small shadow under the navbar.
+  - navbar-expand-lg: full menu on large screens; toggle button on small screens.
+  - container: keeps navbar content inside page margins.
+  - mx-auto text-center: menu items are centered horizontally.
+-->
+<nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav mx-auto text-center">
+                <li class="nav-item"><a class="nav-link" href="#about">نبذة مختصرة</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">المسيرة التعليمية</a></li>
+                <li class="nav-item"><a class="nav-link" href="#teachers">أبرز الشيوخ</a></li>
+                <li class="nav-item"><a class="nav-link" href="#academic">العمل الأكاديمي</a></li>
+                <li class="nav-item"><a class="nav-link" href="#research">البحوث والمؤلفات</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!--
+  10. Main Content
+  - container: keeps content inside page margins.
+  - py-5: top and bottom padding (Bootstrap spacing class).
+  - Each section has an id (about, education, teachers, academic, research) for navigation links.
+  - card shadow-sm: Bootstrap card with a light shadow.
+-->
+<main class="container py-5">
+    <section id="about" class="mb-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title h4">نبذة مختصرة</h2>
+                <p style="line-height:1.4;">
+                  الأستاذ الدكتور مشعل حميد فويران اللهيبي،<br>
+                  عضو هيئة التدريس،<br>
+                  قسم الكتاب والسنة،<br>
+                  كلية الدعوة و أصول الدين،<br>
+                  جامعة أم القرى،<br>
+                  مكة المكرمة،<br>
+                  المملكة العربية السعودية.
+                  </p>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="mb-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title h4">المسيرة التعليمية</h2>
+                <ul class="mb-0">
+                  <li>الدكتوراه: الجامعة الإسلامية بالمدينة المنورة، 1433هـ / 2014م، بتقدير ممتاز.</li>
+                  <li>الماجستير: جامعة أم القرى، 1429هـ / 2008م، بتقدير ممتاز.</li>
+                    <li>البكالوريوس: جامعة أم القرى، 1416هـ / 1996م، بتقدير ممتاز.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="teachers" class="mb-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title h4">أبرز الشيوخ والأساتذة</h2>
+                <p class="mb-0">  الشيخ عبد الله الخليفي (توفي عام 1414 هـ)<br>
+                  الشيخ محمد بن عبد الله السبيل (توفي عام 1434 هـ) <br>
+                  الشيخ عبد الوهاب أبو سليمان (توفي عام 1444 هـ) <br> 
+                  الشيخ عبد الوكيل بن عبد الحق الهاشمي (توفي عام 1447 هـ) <br>
+                  الشيخ عبد الله بن عبد الغني خياط (توفي عام 1415 هـ)  <br>           
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="academic" class="mb-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title h4">العمل الأكاديمي</h2>
+                <p class="mb-0">أستاذ بجامعة أم القرى، كلية الدعوة وأصول الدين، قسم الكتاب والسنة.</p>
+                <ul class="mb-0">
+                  <li> مرويات عمرو بن شعيب عن غير أبيه وجده في السنن الأربع جمعا ودراسة،2022.</li>
+                  <li>تمييز الأكبر والأصغر من رواة الكتب الستة،2022.</li>
+                  <li>كتب الأوائل الحديثية دراسة تأصيلية الأوائل البصرية أنموذجا، 2021.</li>
+                  <li>أسباب ورود الجرح والتعديل في غير مضانه،2019.</li>
+                  <li> مرويات عمرو بن شعيب عن غير أبيه وجده في السنن الأربع جمعا ودراسة،2022.</li>
+                  <li>تمييز الأكبر والأصغر من رواة الكتب الستة،2022.</li>
+                  <li>كتب الأوائل الحديثية دراسة تأصيلية الأوائل البصرية أنموذجا، 2021.</li>
+                  <li>أسباب ورود الجرح والتعديل في غير مضانه،2019.</li>
+                  </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="research" class="mb-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title h4">البحوث والمؤلفات</h2>
+                <ul class="mb-0">
+                  <li> مرويات عمرو بن شعيب عن غير أبيه وجده في السنن الأربع جمعا ودراسة،2022.</li>
+                  <li>تمييز الأكبر والأصغر من رواة الكتب الستة،2022.</li>
+                  <li>كتب الأوائل الحديثية دراسة تأصيلية الأوائل البصرية أنموذجا، 2021.</li>
+                  <li>أسباب ورود الجرح والتعديل في غير مضانه،2019.</li>
+                  <li> مرويات عمرو بن شعيب عن غير أبيه وجده في السنن الأربع جمعا ودراسة،2022.</li>
+                  <li>تمييز الأكبر والأصغر من رواة الكتب الستة،2022.</li>
+                  <li>كتب الأوائل الحديثية دراسة تأصيلية الأوائل البصرية أنموذجا، 2021.</li>
+                  <li>أسباب ورود الجرح والتعديل في غير مضانه،2019.</li>
+                  </ul>
+            </div>
+        </div>
+    </section>
+
+
+    
+    <section id="research" class="mb-4">
+      <div class="card shadow-sm">
+          <div class="card-body">
+              <h2 class="card-title h4">التواصل الاجتماعي</h2>
+                  <a href="https://t.me/your_channel_name" target="_blank" class="btn btn-outline-primary">
+                  <i class="fa-brands fa-telegram"></i> Join Telegram
+                </a>
+             
+      </div>
+  </section>
+
+    
+
+</main>
+
+<!--
+  11. Footer
+  - footer: wrapper class for the footer.
+  - py-4: top and bottom padding (medium).
+  - container text-center: content is centered horizontally.
+  - © 2026: copyright notice.
+-->
+<footer class="footer py-4">
+    <div class="container text-center">© 2026 جميع الحقوق محفوظة</div>
+</footer>
+
+<!--
+  12. Bootstrap JavaScript CDN
+  Required for interactive Bootstrap features like:
+  - navbar toggle (mobile menu)
+  - dropdowns
+  - collapsible sections
+  - modals
+-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
